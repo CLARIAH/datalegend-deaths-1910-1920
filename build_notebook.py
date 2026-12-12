@@ -109,6 +109,9 @@ def main():
             q = QUERIES[qi]
             if block.get("caption"):
                 cells.append(md(f"*{block['caption']}*"))
+            sparql = (ROOT / "queries" / "story" / f"{q}.rq").read_text().rstrip()
+            cells.append(md(f"<details>\n<summary>SPARQL query: <code>queries/story/{q}.rq</code></summary>\n\n"
+                            f"```sparql\n{sparql}\n```\n\n</details>"))
             cells.append(code(f"# queries/story/{q}.rq\n" + VIEWS[qi].format(q=q)))
             qi += 1
     assert qi == len(QUERIES) == len(VIEWS)

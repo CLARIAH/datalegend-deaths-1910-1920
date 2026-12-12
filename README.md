@@ -43,8 +43,9 @@ pip install -r requirements.txt
 jupyter notebook spanish-flu-story.ipynb
 ```
 
-The notebook holds the story's own text, with each query rerun on the local
-QLever and drawn as a table, chart or map. It is saved with its output, so it
+The notebook holds the story's own text. Each query's SPARQL appears in a
+collapsible block, then the query is rerun on the local QLever and drawn
+as a table, chart or map. It is saved with its output, so it
 can also be read without running anything. `build_notebook.py` regenerates
 it from `story/spanish-flu-story-druid.json`.
 
