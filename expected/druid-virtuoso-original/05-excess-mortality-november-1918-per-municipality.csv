@@ -1,0 +1,841 @@
+municipality,mean,november_1918,excess_death_rate
+Born,3,104,35
+Oudheusden,3.5,84,24
+'s-Hertogenbosch,31.5,664,21
+Finsterwolde,9,168,19
+Spaubeek,2,36,18
+Harderwijk,42.5,692,16
+Spaarndam,3,48,16
+Waterlandkerkje,1.5,24,16
+Roggel,7.5,112,15
+Wijlre,3.5,52,15
+Ulestraten,3.5,52,15
+Oude Pekela,22.5,332,15
+Hoogeveen,34,496,15
+Someren,31.5,444,14
+Ransdorp,5.5,76,14
+Den Dungen,9,124,14
+Retranchement,1.5,20,13
+Broekhuizen,1.5,20,13
+Odoorn,29.5,388,13
+Brakel,8,104,13
+Zuidbroek [Gr],6.5,84,13
+Ellewoutsdijk,2.5,32,13
+Zuidlaren,32.5,412,13
+Oud-Valkenburg,3.5,44,13
+Rilland-Bath,6.5,80,12
+Beerta,14,172,12
+Gieten,11.5,140,12
+Hooge en Lage Mierde,13.5,164,12
+Gramsbergen,17.5,212,12
+Hoevelaken,2,24,12
+Heiloo,9,108,12
+Termunten,17.5,208,12
+Weert,46,544,12
+Borger,32,372,12
+De Werken en Sleeuwijk,10.5,120,11
+Soest,30.5,348,11
+Marum,18,204,11
+Emmen,134,1516,11
+Waarde,2.5,28,11
+Schore,2.5,28,11
+Eijsden,12.5,140,11
+Urmond,7.5,84,11
+Westerbork,12.5,136,11
+Beilen,23.5,252,11
+Sint Geertruid,3,32,11
+Ruinen,13.5,144,11
+Wijnandsrade,1.5,16,11
+Haelen,4.5,48,11
+Staphorst,28,296,11
+Haren,15,156,10
+Bleiswijk,5,52,10
+Grootegast,22,228,10
+Leersum,3.5,36,10
+Hoogwoud,3.5,36,10
+Oldebroek,30,308,10
+Dalen,12.5,128,10
+Winschoten,45,456,10
+Posterholt,11.5,116,10
+Noordwijk,21.5,216,10
+Spijkenisse,6,60,10
+Geulle,6,60,10
+Bingelrade,2,20,10
+Veen,4,40,10
+Onstwedde,82,812,10
+Gronsveld,8.5,84,10
+Valkenburg [Li],4.5,44,10
+Coevorden,26,252,10
+Gasselte,12,116,10
+Swalmen,7.5,72,10
+Wieringerwaard,2.5,24,10
+Empel en Meerwijk,2.5,24,10
+Willemstad,5.5,52,9
+Vlierden,5.5,52,9
+Nieuwkoop,11.5,108,9
+Belfeld,3,28,9
+Blokzijl,3,28,9
+Beegden,3,28,9
+Oerle,3,28,9
+Werkhoven,3.5,32,9
+Anloo,18.5,168,9
+Achtkarspelen,63.5,572,9
+Krabbendijke,8,72,9
+Sint-Michielsgestel,16.5,148,9
+Avenhorn,4.5,40,9
+Wilsum,4.5,40,9
+Eelde,10,88,9
+Brunssum,11,96,9
+Vlagtwedde,34,296,9
+Nederhemert,6,52,9
+Scheemda,26,220,8
+Luyksgestel,12,100,8
+Dongen,44.5,368,8
+Wijk bij Duurstede,21.5,176,8
+Blokker,7.5,60,8
+Bovenkarspel,9,72,8
+Nijeveen,6.5,52,8
+Arnemuiden,11,88,8
+Rauwerderhem,9,72,8
+Oirsbeek,6,48,8
+"Dieden, Demen en Langel",1.5,12,8
+Koedijk,6,48,8
+Hoogkerk,7,56,8
+Vlodrop,6.5,52,8
+Sijbekarspel,1.5,12,8
+Sappemeer,19.5,156,8
+Nuland,4.5,36,8
+Kattendijke,1.5,12,8
+Vreeland,2,16,8
+Ermelo,22.5,176,8
+Dalfsen,30,232,8
+Schinnen,13.5,104,8
+IJzendijke,13,100,8
+Echteld,10,76,8
+Zuidwolde,19.5,148,8
+Maasniel,9.5,72,8
+Asten,27.5,208,8
+Assendelft,9,68,8
+Harenkarspel,9,68,8
+Berkhout,8,60,8
+Hemelumer Oldephaert en Noordwolde,15,112,7
+Geleen,14,104,7
+Herwijnen,7,52,7
+De Wijk,7,52,7
+Hellendoorn,40,296,7
+Slochteren,51,376,7
+Vries,18.5,136,7
+Lexmond,6,44,7
+Borkel en Schaft,5.5,40,7
+Hattem,16,116,7
+Bergeyk,21,152,7
+Nijkerk,41.5,300,7
+Heemskerk,15,108,7
+Nederweert,25,180,7
+Muntendam,20,144,7
+Capelle,15,108,7
+Langbroek,5,36,7
+Kloetinge,4.5,32,7
+Borssele,4.5,32,7
+Kesteren,27,192,7
+Uitgeest,13,92,7
+Zweeloo,8.5,60,7
+Jaarsveld,8.5,60,7
+Kortenhoef,8.5,60,7
+Opsterland,58.5,412,7
+Nuth,8,56,7
+Nieuwe Pekela,24,168,7
+Hoogezand,34,236,7
+Ridderkerk,35.5,244,7
+Noordgouwe,7,48,7
+Duizel en Steensel,3.5,24,7
+Wormer,7,48,7
+Utingeradeel,17.5,120,7
+Spanbroek,7,48,7
+Oirschot,17,116,7
+Drunen,16.5,112,7
+Dantumadeel,52,352,7
+Heesch,13,88,7
+Zeelst,13,88,7
+Muiden,9.5,64,7
+Voerendaal,12.5,84,7
+Udenhout,15.5,104,7
+Norg,15.5,104,7
+Limbricht,6,40,7
+Maarheeze,3,20,7
+Heerlen,105,696,7
+Smallingerland,53.5,352,7
+Zesgehuchten,11,72,7
+Margraten,5.5,36,7
+Heeswijk,5.5,36,7
+"Hoogeloon, Hapert en Casteren",11,72,7
+Assen,65,424,7
+Dubbeldam,13.5,88,7
+Lierop,8,52,7
+Midwolda,21,136,6
+Naarden,13,84,6
+Helden,20,128,6
+Oud-Vossemeer,5,32,6
+Roosteren,5,32,6
+Wouw,27,172,6
+Herwen en Aerdt,19.5,124,6
+Bierum,17,108,6
+Budel,40.5,256,6
+Besoijen,9.5,60,6
+Hontenisse,25,156,6
+Loon op Zand,47.5,296,6
+Batenburg,4.5,28,6
+Wildervank,31.5,196,6
+Rijsbergen,13.5,84,6
+Hoofdplaat,4.5,28,6
+Steenwijk,31,192,6
+Bellingwolde,22,136,6
+Stoppeldijk,6.5,40,6
+Haaren,8.5,52,6
+Woubrugge,8.5,52,6
+Smilde,25.5,156,6
+Ameide,8.5,52,6
+Lemsterland,31.5,192,6
+Veendam,49.5,300,6
+Mesch,2,12,6
+Grootebroek,16,96,6
+Esch,4,24,6
+Ruinerwold,10,60,6
+Linne,4,24,6
+Wittem,2,12,6
+Wedde,12,72,6
+Aarle-Rixtel,14,84,6
+Kapelle,6,36,6
+Biggekerke,2,12,6
+Urk,12,72,6
+Twisk,2,12,6
+Clinge,23.5,140,6
+Beek [Li],11.5,68,6
+Raamsdonk,38,224,6
+Thorn,7.5,44,6
+Weststellingwerf,73,428,6
+Waspik,13,76,6
+Zijpe,13,76,6
+Edam,31.5,184,6
+Heerhugowaard,18.5,108,6
+Holten,18.5,108,6
+Druten,24,140,6
+Leimuiden,5.5,32,6
+Hoensbroek,11,64,6
+Beuningen,14.5,84,6
+Buren,45,260,6
+Werkendam,16,92,6
+Kerkwerve,3.5,20,6
+Staveren,3.5,20,6
+Wanneperveen,3.5,20,6
+Warmenhuizen,7,40,6
+Zoetermeer,7,40,6
+Hulsberg,7,40,6
+Beers,3.5,20,6
+Tienhoven [Ut],3.5,20,6
+Meeden,8.5,48,6
+Sassenheim,8.5,48,6
+Koewacht,17,96,6
+Bemmel,49,276,6
+Doniawerstal,20,112,6
+Wageningen,35,196,6
+Berlicum,11.5,64,6
+Appingedam,18,100,6
+Wymbritseradeel,50.5,280,6
+Hilversum,102.5,568,6
+Hunsel,6.5,36,6
+Wilnis,6.5,36,6
+Heerde,29,160,6
+Amersfoort,107.5,592,6
+Hasselt,8,44,6
+'t Zandt,8,44,6
+Castricum,25.5,140,5
+Voorst,50.5,276,5
+Heer,20.5,112,5
+Waalwijk,31.5,172,5
+Yerseke,11,60,5
+Steenderen,11,60,5
+Geertruidenberg,12.5,68,5
+Schoterland,61.5,332,5
+Velsen,71.5,384,5
+Ede,129,692,5
+Ursem,4.5,24,5
+Heythuysen,9,48,5
+Schinveld,7.5,40,5
+Nisse,1.5,8,5
+Nieuwolda,6,32,5
+Voorschoten,12,64,5
+Zuidzande,1.5,8,5
+Gendt,13.5,72,5
+Grathem,6,32,5
+Burgh,1.5,8,5
+Schellinkhout,1.5,8,5
+Oostkapelle,3,16,5
+Andel,4.5,24,5
+Deventer,126.5,672,5
+Heeze,30.5,160,5
+Tilburg,225,1180,5
+Sneek,55,288,5
+Sluis [1],10,52,5
+Liempde,8.5,44,5
+'s-Graveland,8.5,44,5
+Weesp,24,124,5
+Barneveld,46.5,240,5
+Chaam,7,36,5
+Breskens,7,36,5
+Bergen [Li],12.5,64,5
+Bergen [NH],12.5,64,5
+Huizen,23.5,120,5
+Maastricht,215.5,1100,5
+Sittard,34.5,176,5
+Harlingen,45.5,232,5
+Ossenisse,5.5,28,5
+Hoedekenskerke,5.5,28,5
+Genemuiden,11,56,5
+Kethel en Spaland,5.5,28,5
+Hoogland,16.5,84,5
+Sint-Oedenrode,26,132,5
+Gulpen,15,76,5
+Broek op Langendijk,9.5,48,5
+Lisse,19,96,5
+Sint Annaland,12,60,5
+'s-Heerenhoek,8,40,5
+Wessem,4,20,5
+Horssen,4,20,5
+Meliskerke,4,20,5
+Poederoijen,4,20,5
+Zeist,59.5,296,5
+Amerongen,18.5,92,5
+Nijmegen,230,1140,5
+Noordbroek,10.5,52,5
+Elburg,31.5,156,5
+'s-Gravenmoer,6.5,32,5
+Zaandijk,6.5,32,5
+Rhenen,24.5,120,5
+Baardwijk,9,44,5
+Sas van Gent,14,68,5
+Meppel,48,232,5
+Winterswijk,53,256,5
+Apeldoorn,161.5,780,5
+Sint Maarten,2.5,12,5
+Amby,7.5,36,5
+Schoondijke,10,48,5
+Mheer,7.5,36,5
+Kerkwijk,5,24,5
+Nieuweschans,7.5,36,5
+Halsteren,25,120,5
+Herpen,12.5,60,5
+Renswoude,7.5,36,5
+Monnickendam,12.5,60,5
+Grijpskerke,5,24,5
+Loenen [2],5,24,5
+Rhoon,7.5,36,5
+Zuid- en Noord-Schermer,2.5,12,5
+Maurik,12.5,60,5
+Marken,7.5,36,5
+Terheijden,23.5,112,5
+Krommenie,18.5,88,5
+Tubbergen,32,152,5
+Ouder-Amstel,13.5,64,5
+Graauw en Langendam,11,52,5
+Bunschoten,11,52,5
+Noordwijkerhout,19.5,92,5
+Ubbergen,28,132,5
+Ængwirden,23,108,5
+Den Ham,29,136,5
+Oisterwijk,14.5,68,5
+Venray,62.5,292,5
+Oost- en West-Souburg,12,56,5
+Tietjerksteradeel,76.5,356,5
+Neer,9.5,44,5
+Millingen,9.5,44,5
+Eersel,9.5,44,5
+Weerselo,13,60,5
+Ten Boer,16.5,76,5
+Ooststellingwerf,73,336,5
+Cadzand,3.5,16,5
+Alkemade,31.5,144,5
+Hoogkarspel,7,32,5
+Gameren,7,32,5
+Standdaarbuiten,14,64,5
+Everdingen,3.5,16,5
+Vrijhoeve-Capelle,3.5,16,5
+Eenrum,7,32,5
+Oostvoorne,7,32,5
+Menaldumadeel,36,164,5
+Diepenveen,18.5,84,5
+Putten,26.5,120,5
+Franekeradeel,19.5,88,5
+Bunde,8,36,5
+Wijk en Aalburg,8,36,5
+Andijk,8,36,5
+Landsmeer,8,36,5
+Maashees en Overloon,8,36,5
+Oldekerk,4.5,20,4
+Schin op Geul,4.5,20,4
+Obdam,4.5,20,4
+Merkelbeek,4.5,20,4
+Winsum,9,40,4
+Zierikzee,32.5,144,4
+Made en Drimmelen,19,84,4
+Moergestel,14.5,64,4
+Bladel en Netersel,14.5,64,4
+Middelburg [Ze],89,392,4
+Hedel,10,44,4
+Wierden,30,132,4
+Etten en Leur,62,272,4
+Leek,26.5,116,4
+Driebergen,16.5,72,4
+Echt,11,48,4
+Biervliet,11,48,4
+Egmond-Binnen,5.5,24,4
+Bergschenhoek,5.5,24,4
+Colijnsplaat,5.5,24,4
+Delfzijl,34,148,4
+Wijchen,24,104,4
+Oijen en Teeffelen,6.5,28,4
+Zuiddorpe,6.5,28,4
+Horn,6.5,28,4
+Hennaarderadeel,20.5,88,4
+Westervoort,7.5,32,4
+Nieuwerkerk [Duiveland],7.5,32,4
+Berkel-Enschot,7.5,32,4
+Linschoten,7.5,32,4
+Leeuwarden,182,772,4
+"Megen, Haren en Macharen",8.5,36,4
+Mierlo,36,152,4
+Zwartsluis,18,76,4
+Epe,46.5,196,4
+Wormerveer,19,80,4
+Ottersum,9.5,40,4
+Groningen,445,1872,4
+Kollumerland en Nieuwkruisland,39,164,4
+Barradeel,25,104,4
+IJsselmuiden,12.5,52,4
+Vlissingen,78,324,4
+Berghem,13.5,56,4
+Doesburg,19.5,80,4
+Dinteloord en Prinsenland,20.5,84,4
+Goirle,23.5,96,4
+Roermond,71.5,292,4
+Aalten,50,204,4
+Den Helder,117.5,476,4
+Wamel,45.5,184,4
+Nieuwendam,6,24,4
+Pernis,11,44,4
+Schimmert,9,36,4
+Huisseling en Neerloon,5,20,4
+Stevensweert,7,28,4
+Heemstede,37,148,4
+Domburg,4,16,4
+Borgharen,4,16,4
+Zwollerkerspel,19,76,4
+Est en Opijnen,5,20,4
+Gennep,16,64,4
+Baarle-Nassau,18,72,4
+Elkerzee,2,8,4
+Wognum,9,36,4
+Woudrichem,5,20,4
+Zuilen,6,24,4
+Nieuwenhoorn,4,16,4
+Princenhage,113.5,448,4
+Tiel,57,224,4
+Leeuwarderadeel,46,180,4
+Sloten [NH],37,144,4
+Sloten [Fr],37,144,4
+Kruiningen,16.5,64,4
+Sint Jansteen,15.5,60,4
+Purmerend,28,108,4
+Ammerzoden,13.5,52,4
+Borne,26,100,4
+Loppersum,12.5,48,4
+Doorn,12.5,48,4
+Wonseradeel,35.5,136,4
+Raalte,34.5,132,4
+Alphen en Riel,11.5,44,4
+Oud-Beijerland,27.5,104,4
+Rolde,8.5,32,4
+Tegelen,25.5,96,4
+Ovezande,7.5,28,4
+Bergharen,7.5,28,4
+Klimmen,7.5,28,4
+Havelte,14,52,4
+Rucphen,41,152,4
+Axel,27,100,4
+Arcen en Velden,13,48,4
+Workum,13,48,4
+Meerkerk,6.5,24,4
+Zaamslag,13,48,4
+Haarlem,331.5,1224,4
+Maarssen,12,44,4
+Lonneker,99.5,364,4
+Delft,180.5,660,4
+Scherpenisse,5.5,20,4
+Nieuwveen,16.5,60,4
+Roden,11,40,4
+Herten,5.5,20,4
+Noorddijk,5.5,20,4
+Akersloot,5.5,20,4
+Westdorpe,11,40,4
+Adorp,5.5,20,4
+Olst,22,80,4
+Vught,56.5,204,4
+Rijssen,34.5,124,4
+Goor,14.5,52,4
+Schaesberg,14.5,52,4
+Dwingeloo,13.5,48,4
+Haps,4.5,16,4
+Haaksbergen,18,64,4
+Montfoort,13.5,48,4
+Oldehove,9,32,4
+Dokkum,18,64,4
+Zuid-Scharwoude,4.5,16,4
+Riethoven,4.5,16,4
+Nibbixwoud,4.5,16,4
+Venlo,101.5,360,4
+Westdongeradeel,43,152,4
+IJsselmonde,17,60,4
+Aalsmeer,25,88,4
+Maartensdijk,12.5,44,4
+Alkmaar,99,348,4
+Utrecht,511.5,1796,4
+"Alem, Maren en Kessel",8,28,4
+Brouwershaven,8,28,4
+Heinkenszand,8,28,4
+Kampen,90.5,316,3
+Oldemarkt,11.5,40,3
+Ulrum,11.5,40,3
+Koudekerke [Walcheren],18.5,64,3
+Bloemendaal,65,224,3
+Eemnes,7,24,3
+Schaijk,7,24,3
+Graft,3.5,12,3
+Hellevoetsluis,10.5,36,3
+Renesse,3.5,12,3
+Rijnsaterwoude,3.5,12,3
+Brummen,35,120,3
+Zaandam,87.5,300,3
+Zonnemaire,3.5,12,3
+Breda,289,988,3
+Heumen,16.5,56,3
+Elst,59,200,3
+Hillegom,29.5,100,3
+Melick en Herkenbosch,13,44,3
+Bergh,65,220,3
+Baarderadeel,22.5,76,3
+Zevenaar,43,144,3
+Nistelrode,12,40,3
+Genderen,6,20,3
+Heenvliet,6,20,3
+Uden,62.5,208,3
+Amsterdam,73.5,244,3
+Baarn,41,136,3
+Franeker,41,136,3
+Klundert,23,76,3
+Uithoorn,11,36,3
+Aalst [NB],11,36,3
+Rijswijk [ZH],22,72,3
+Gendringen,88,288,3
+Geffen,11,36,3
+Rijswijk [NB],22,72,3
+Koog aan de Zaan,11,36,3
+Almkerk,18.5,60,3
+Vreeswijk,12.5,40,3
+Reusel,20,64,3
+Fijnaart en Heijningen,17.5,56,3
+Middelie,2.5,8,3
+Hindeloopen,2.5,8,3
+"Oost-, West- en Middelbeers",10,32,3
+Woudenberg,12.5,40,3
+Heusden,27.5,88,3
+Stramproy,7.5,24,3
+Arnhem,281.5,900,3
+Geldermalsen,26.5,84,3
+Son en Breugel,16.5,52,3
+'s-Gravenhage,1097.5,3448,3
+Zundert,32,100,3
+Wemeldinge,9,28,3
+Wolphaartsdijk,9,28,3
+Lopik,9,28,3
+Stiphout,9,28,3
+Cuijk en Sint Agatha,18,56,3
+Woensdrecht,24.5,76,3
+Zutphen,115,356,3
+Susteren,22,68,3
+Roosendaal en Nispen,94.5,292,3
+Ginneken en Bavel,80.5,248,3
+'s-Heer Arendskerke,13,40,3
+Bathmen,6.5,20,3
+Broek in Waterland,6.5,20,3
+Ouwerkerk,6.5,20,3
+Rotterdam,1966,6040,3
+Dordrecht,231,708,3
+Goes,23.5,72,3
+Deurne en Liessel,81,248,3
+Breukelen-Nijenrode,10.5,32,3
+Meerssen,35.5,108,3
+Steenwijkerwold,26.5,80,3
+Poortugaal,34.5,104,3
+Driel,81,244,3
+Diemen,4,12,3
+Sint Philipsland,8,24,3
+Grevenbicht,8,24,3
+Helmond,83,248,3
+Vinkeveen en Waverveen,17.5,52,3
+Vaals,44.5,132,3
+Hooge en Lage Zwaluwe,27,80,3
+Barsingerhorn,9.5,28,3
+Oud- en Nieuw-Gastel,43.5,128,3
+Groenlo,49.5,144,3
+Loosdrecht,16.5,48,3
+Zwaag,5.5,16,3
+Woerden,27.5,80,3
+Schalkwijk,5.5,16,3
+Zoutelande,5.5,16,3
+Oostzaan,12.5,36,3
+"Nuenen, Gerwen en Nederwetten",25,72,3
+Steenbergen,54.5,156,3
+Helvoirt,7,20,3
+Berg en Terblijt,7,20,3
+Poortvliet,7,20,3
+Gilze en Rijen,24,68,3
+Meerlo,8.5,24,3
+Eindhoven,74,208,3
+Idaarderadeel,20,56,3
+Oss,60.5,168,3
+Waalre,14.5,40,3
+Bergen op Zoom,149.5,412,3
+Zandvoort,16,44,3
+Boxtel,39.5,108,3
+Texel,28,76,3
+Rosmalen,29.5,80,3
+Schijndel,32.5,88,3
+Schiedam,104.5,280,3
+Leiden,291.5,780,3
+Grafhorst,3,8,3
+Westerhoven,6,16,3
+Westbroek,4.5,12,3
+Het Bildt,37.5,100,3
+Schagen,10.5,28,3
+Slenaken,3,8,3
+Uithuizen,12,32,3
+De Bilt,18,48,3
+Ravenstein,4.5,12,3
+Hengstdijk,3,8,3
+Wissenkerke [NBev],19.5,52,3
+Grijpskerk,12,32,3
+Oude Niedorp,7.5,20,3
+Sint Maartensdijk,13.5,36,3
+Giessen,3,8,3
+Bolsward,26,68,3
+Nieuwer-Amstel,24.5,64,3
+Overschie,24.5,64,3
+Leende,18.5,48,3
+Brielle,17,44,3
+Scherpenzeel,11,28,3
+Leusden,11,28,3
+Oostdongeradeel,31.5,80,3
+Vriezenveen,25.5,64,3
+Nieuw-Vossemeer,8,20,3
+Veghel,53.5,132,2
+Dinther,13,32,2
+Haskerland,39,96,2
+Valkenswaard,26,64,2
+Zelhem,52.5,128,2
+Bakel en Milheeze,11.5,28,2
+Hengelo [Ge],87.5,212,2
+Hengelo [Ov],87.5,212,2
+Zaltbommel,38,92,2
+Nieuwenhagen,21.5,52,2
+Lochem,41.5,100,2
+Schermerhorn,5,12,2
+De Rijp,10,24,2
+Mijdrecht,10,24,2
+Wanroij,5,12,2
+Berkel en Rodenrijs,15,36,2
+Beemster,23.5,56,2
+Boekel,13.5,32,2
+Leerdam,30.5,72,2
+Beugen en Rijkevoort,8.5,20,2
+Oldenzaal,25.5,60,2
+Hoeven,25.5,60,2
+Vianen,12,28,2
+Tholen,15.5,36,2
+Hoorn,61,140,2
+Oudewater,21,48,2
+Philippine,3.5,8,2
+Gassel,3.5,8,2
+Boschkapelle,3.5,8,2
+Heino,14,32,2
+Lithoijen,3.5,8,2
+Zevenhoven,3.5,8,2
+Sambeek,12.5,28,2
+Veenendaal,21.5,48,2
+Venhuizen,9,20,2
+Oudkarspel,9,20,2
+Eibergen,61.5,136,2
+Laren [NH],38,84,2
+Laren [Ge],38,84,2
+Wieringen,14.5,32,2
+Hillegersberg,20,44,2
+Gaasterland,27.5,60,2
+IJlst,5.5,12,2
+Diever,11,24,2
+Dreumel,16.5,36,2
+Ferwerderadeel,38.5,84,2
+Wijhe,24,52,2
+Simpelveld,18.5,40,2
+Oosterhout,87,188,2
+Hoek,13,28,2
+Oudenbosch,28,60,2
+Nieuwstadt,7.5,16,2
+Leiderdorp,7.5,16,2
+Rijnsburg,15,32,2
+Buiksloot,7.5,16,2
+Ezinge,7.5,16,2
+Rheden,85.5,180,2
+Enkhuizen,34.5,72,2
+Losser,48,100,2
+Groesbeek,27,56,2
+Culemborg,51,104,2
+Oostburg,25.5,52,2
+Schiermonnikoog,2,4,2
+Vierlingsbeek,10,20,2
+Zoeterwoude,20,40,2
+Vrouwenpolder,4,8,2
+Noorbeek,4,8,2
+Itteren,2,4,2
+Cromvoirt,4,8,2
+Bunnik,6,12,2
+Horst,32,64,2
+Abbekerk,2,4,2
+Beusichem,4,8,2
+Oudelande,4,8,2
+Geervliet,6,12,2
+Beets,2,4,2
+Wanssum,6,12,2
+Gorinchem,2,4,2
+Giethoorn,10,20,2
+Zwartewaal,2,4,2
+Ter Aar,24,48,2
+Almelo [2],66.5,132,2
+Hilvarenbeek,22.5,44,2
+Zeeland,12.5,24,2
+Houten,12.5,24,2
+Teteringen,37.5,72,2
+Zwolle,188,360,2
+Vlijmen,27.5,52,2
+Zuidhorn,8.5,16,2
+Maasbree,8.5,16,2
+Vuren,17,32,2
+Zuidland,8.5,16,2
+Eede,8.5,16,2
+Aardenburg,15,28,2
+Leens,15,28,2
+Cadier en Keer,6.5,12,2
+Harmelen,6.5,12,2
+Beek en Donk,30.5,56,2
+Ewijk,11,20,2
+Haarlemmerliede en Spaarnwoude,20,36,2
+Haamstede,4.5,8,2
+Abcoude-Baambrugge,4.5,8,2
+Ossendrecht,27,48,2
+Kamperveen,4.5,8,2
+Kantens,4.5,8,2
+Amstenrade,4.5,8,2
+Kockengen,4.5,8,2
+Nieuwe Niedorp,4.5,8,2
+Bedum,20.5,36,2
+Enschede,193,336,2
+Reek,7,12,2
+Abcoude-Proostdij,9.5,16,2
+Lieshout,9.5,16,2
+Nederhorst den Berg,9.5,16,2
+Stedum,9.5,16,2
+Beverwijk,28.5,48,2
+Oegstgeest,12,20,2
+Vleuten,14.5,24,2
+Geldrop,37,60,2
+Nieuw-Helvoet,5,8,2
+Baarland,2.5,4,2
+Aagtekerke,2.5,4,2
+Diepenheim,10,16,2
+Cothen,5,8,2
+Warmond,5,8,2
+Oosthuizen,5,8,2
+Boskoop,25.5,40,2
+Uithuizermeeden,18,28,2
+Veldhoven en Meerveldhoven,18,28,2
+Medemblik,18,28,2
+Eijgelshoven,10.5,16,2
+Escharen,10.5,16,2
+Westzaan,8,12,2
+Schoorl,8,12,2
+Meijel,16,24,2
+Stavenisse,8,12,2
+Diessen,8,12,2
+"Vessem, Wintelre en Knegsel",13.5,20,1
+Ameland,13.5,20,1
+Grubbenvorst,5.5,8,1
+Groede,11,16,1
+Dreischor,5.5,8,1
+Mill en Sint Hubert,19.5,28,1
+Veere,8.5,12,1
+IJsselstein,20,28,1
+Beesel,14.5,20,1
+Zevenbergen,59.5,80,1
+Ootmarsum,6,8,1
+Driewegen,3,4,1
+Asperen,6,8,1
+Heerewaarden [2],6,8,1
+Overslag,3,4,1
+Terschelling,18.5,24,1
+Ambt Delden,15.5,20,1
+Benschop,9.5,12,1
+Maasbracht,6.5,8,1
+Zegwaart,13,16,1
+Houthem,6.5,8,1
+Gemert,30,36,1
+Stein [Li],13.5,16,1
+Hulst,27,32,1
+Boxmeer,17,20,1
+Mook en Middelaar,7,8,1
+Bocholtz,14,16,1
+Oosterland,7,8,1
+Nieuwvliet,3.5,4,1
+Neede,21,24,1
+Lith,14.5,16,1
+Baflo,11,12,1
+Winkel,7.5,8,1
+Grave,19.5,20,1
+Loosduinen,8,8,1
+Meeuwen,4,4,1
+Schoonrewoerd,4,4,1
+Zegveld,4,4,1
+Bruinisse,16.5,16,1
+Montfort,8.5,8,1
+Erp,22,20,1
+Rockanje,9,8,1
+Kloosterburen,9.5,8,1
+Kessel [Li],9.5,8,1
+Ilpendam,5,4,1
+Jutphaas,10,8,1
+Putte,5.5,4,1
+Oeffelt,5.5,4,1
+Heteren,5.5,4,1
+Egmond aan Zee,17.5,12,1
+Baexem,6,4,1
+Warffum,12,8,1
+Kamerik [2],12,8,1
+Vlieland,6,4,1
+Dussen,19,12,1
+Polsbroek [2],6.5,4,1
+Hedikhuizen,6.5,4,1
+Nieuw- en Sint Joosland,6.5,4,1
+Usquert,6.5,4,1
+Munstergeleen,7,4,1
+Aduard,7.5,4,1
+Kortgene,7.5,4,1
+Middelstum,7.5,4,1
+Westkapelle,17,8,0
+Heel en Panheel,20,4,0

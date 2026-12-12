@@ -1,0 +1,33 @@
+#+ summary: Total deaths in the Netherlands by month
+#+ description: Query 03 of the data story 'The Spanish Flu Epidemic in The Netherlands 1918-19' (fixed for standard SPARQL 1.1 engines; see docs/query-fixes.md).
+#+ endpoint: http://localhost:7019
+#+ tags:
+#+   - spanish-flu
+#+   - deaths-1910-1920
+# druid-url: https://druid.datalegend.net/fair-paper-project/-/queries/Total-deaths-in-The-Netherlands-by-month/4
+# visualisation: chart
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+PREFIX schema: <http://schema.org/>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX iisgv: <https://iisg.amsterdam/openarchdeaths1910_1920/vocab/>
+PREFIX iisgv2: <https://iisg.amsterdam/openarchdeath/vocab/>
+PREFIX gg: <http://www.gemeentegeschiedenis.nl/gg-schema#>
+PREFIX geo: <http://www.opengis.net/ont/geosparql#>
+PREFIX bio: <http://purl.org/vocab/bio/0.1/>
+
+SELECT ?month (sum(if(?year = "1910"^^<http://www.w3.org/2001/XMLSchema#int>, 1, 0)) as ?1910) 
+      (sum(if(?year = "1913"^^<http://www.w3.org/2001/XMLSchema#int>, 1, 0)) as ?1913) 
+      (sum(if(?year = "1918"^^<http://www.w3.org/2001/XMLSchema#int>, 1, 0)) as ?1918)
+      (sum(if(?year = "1919"^^<http://www.w3.org/2001/XMLSchema#int>, 1, 0)) as ?1919)
+
+WHERE {
+      
+  ?death a bio:Death .
+  ?death iisgv:deceased ?deceased .
+  ?death bio:date ?date .
+ 
+  BIND(month(xsd:dateTime(?date)) as ?month)
+  BIND(year(xsd:dateTime(?date)) as ?year) FILTER(BOUND(?year))  # skip records without a valid date   
+    
+} GROUP BY ?month ORDER BY ASC(?month)

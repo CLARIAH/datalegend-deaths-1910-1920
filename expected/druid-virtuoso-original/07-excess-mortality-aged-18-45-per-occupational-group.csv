@@ -1,0 +1,59 @@
+group_code,occupational_group,mean,1918,excess_death_rate
+071,Professional Nurses,7.75,42,5
+641,Fishermen,21.125,76,4
+754,Weavers and Related Workers,9.125,36,4
+300,"Clerical and Related Workers, Specialisation Unknown",7.625,33,4
+393,Correspondence and Reporting Clerks,33.375,127,4
+711,Miners and Quarrymen,10.875,46,4
+832,"Toolmakers, Metal Pattern Makers and Metal Markers",7.375,30,4
+773,Butchers and Meat Preparers,15.75,52,3
+331,Bookkeepers and Cashiers,10.375,33,3
+621,General Farm Workers,19.625,56,3
+582,Policemen and Detectives,6.625,22,3
+974,Excavators,19.125,53,3
+310,Government Executive Officials,5.5,15,3
+370,Mail Distribution Clerks,21.125,60,3
+451,"Salesmen, Shop Assistants and Demonstrators",19.875,66,3
+540,Maids and Related Housekeeping Service Workers Not Elsewhere Classified,92.875,276,3
+986,Animal and Animal-Drawn Vehicle Drivers,24.25,71,3
+942,Basketry Weavers and Brush Makers,9.5,27,3
+873,Sheet-Metal Workers,7.75,21,3
+042,Ships' Deck Officers and Pilots,37.5,123,3
+410,Working Proprietors (Wholesale and Retail Trade),95.75,289,3
+771,Grain Millers and Related Workers,6.875,18,3
+791,Tailors and Dressmakers,31.875,86,3
+811,Cabinetmakers,12.375,42,3
+629,Agricultural and Animal Husbandry Workers Not Elsewhere Classified,7.75,22,3
+849,"Machinery Fitters, Machine Assemblers and Precision Instrument Makers (except Electrical) Not Elsewhere Classified",7,24,3
+627,Nursery Workers and Gardeners,12.875,39,3
+622,Field Crop and Vegetable Farm Workers,71.375,216,3
+819,Cabinetmakers and Related Woodworkers Not Elsewhere Classified,19.75,50,3
+999,Workers Not Elsewhere Classified,433.75,1438,3
+921,Compositors and Type-Setters,17.875,46,3
+782,Cigar Makers,22.5,59,3
+612,Specialised Farmers,294,913,3
+776,"Bakers, Pastry Cooks and Confectionery Makers",34.5,98,3
+133,Primary Education Teachers,29.125,95,3
+141,Ministers of Religion and Related Members of Religious Orders,14.25,49,3
+432,Commercial Travellers and Manufacturers Agents,11.25,27,2
+959,Construction Workers Not Elsewhere Classified,7.75,19,2
+570,"Hairdressers, Barbers, Beauticians and Related Workers",12.625,30,2
+985,Motor-Vehicle Drivers,8.25,15,2
+842,"Watch, Clock and Precision Instrument Makers",5.375,12,2
+969,Stationary Engine and Related Equipment Operators Not Elsewhere Classified,7.875,13,2
+951,"Bricklayers, Stonemasons and Tile Setters",23.75,57,2
+931,"Painters, Construction",36.375,85,2
+452,"Street Vendors, Canvassers and News Vendors",11.5,27,2
+510,"Working Proprietors (Catering, Lodging and Leisure Services)",16.25,27,2
+983,Railway Engine-Drivers and Firemen,11.25,23,2
+552,"Charworkers, Cleaners and Related Workers",8.5,18,2
+560,"Launderers, Dry-Cleaners and Pressers",8.125,15,2
+795,Sewers and Embroiderers,38.875,73,2
+399,Clerks Not Elsewhere Classified,7,14,2
+583,Military,17.875,38,2
+532,"Waiters, Bartenders and Related Workers",10.25,17,2
+954,"Carpenters, Joiners and Parquetry Workers",69.75,174,2
+981,"Ships' Deck Ratings, Barge Crews and Boatmen",21.25,50,2
+831,"Blacksmiths, Hammersmiths and Forging-Press Operators",31.625,79,2
+801,Shoemakers and Shoe Repairers,25.25,61,2
+971,Dockers and Freight Handlers,19,36,2

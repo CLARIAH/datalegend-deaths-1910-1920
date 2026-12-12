@@ -1,0 +1,21 @@
+# QLever configuration for the deaths-1910-1920 dataset.
+# run.py copies this file into work/ and runs `qlever` there, next to the data.
+
+[data]
+NAME        = deaths-1910-1920
+DESCRIPTION = Dutch death certificates 1910-1920 as RDF (formerly dataLegend/deaths-1910-1920 on Druid)
+
+[index]
+INPUT_FILES      = deaths-1910-1920.nq.gz
+MULTI_INPUT_JSON = [{"cmd": "zcat deaths-1910-1920.nq.gz", "format": "nq"}]
+SETTINGS_JSON    = { "num-triples-per-batch": 1000000 }
+
+[server]
+PORT               = 7019
+MEMORY_FOR_QUERIES = 4G
+CACHE_MAX_SIZE     = 1G
+TIMEOUT            = 300s
+
+[runtime]
+SYSTEM = docker
+IMAGE  = docker.io/adfreiburg/qlever:latest

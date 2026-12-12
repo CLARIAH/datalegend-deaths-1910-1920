@@ -1,0 +1,60 @@
+#+ summary: Share of known occupations per municipality
+#+ description: Query 02 of the data story 'The Spanish Flu Epidemic in The Netherlands 1918-19' (fixed for standard SPARQL 1.1 engines; see docs/query-fixes.md).
+#+ endpoint: http://localhost:7019
+#+ tags:
+#+   - spanish-flu
+#+   - deaths-1910-1920
+# druid-url: https://druid.datalegend.net/fair-paper-project/-/queries/Share-of-known-occupations/5
+# visualisation: geo
+prefix xsd: <http://www.w3.org/2001/XMLSchema#>
+prefix schema: <http://schema.org/>
+prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+prefix iisgv: <https://iisg.amsterdam/openarchdeaths1910_1920/vocab/>
+prefix iisgv2: <https://iisg.amsterdam/openarchdeath/vocab/>
+prefix gg: <http://www.gemeentegeschiedenis.nl/gg-schema#>
+prefix geo: <http://www.opengis.net/ont/geosparql#>
+prefix bio: <http://purl.org/vocab/bio/0.1/>
+prefix bif: <http://www.openlinksw.com/schemas/bif#>
+
+# Restructured for QLever (2026-12-12): aggregate deaths per municipality code
+# first, then join geometries. Same result under standard (set) semantics,
+# far less memory than joining every death with every geometry.
+select distinct ?amco ?gg_gemeente ?occ_n ?deceased_n ?occshare ?wktColor ?wkt ?wktTooltip
+where {
+  {
+    select ?amco (count(?occ) as ?occ_n) (count(?deceased) as ?deceased_n)
+    where {
+      ?death a bio:Death .
+      ?death iisgv:deceased ?deceased .
+      optional { ?deceased schema:hasOccupation ?occ }
+      ?deceased iisgv:ageYears ?age .          # used to exclude children
+      ?death bio:date ?date .
+      ?death iisgv:event_location ?gemeente .
+      ?gemeente gg:amsterdamCode ?amco .
+      bind(year(xsd:dateTime(?date)) as ?year) FILTER(BOUND(?year))  # skip records without a valid date
+      filter(?age >= "18"^^<http://www.w3.org/2001/XMLSchema#int>)
+    } group by ?amco
+  }
+  ?amco ^gg:amsterdamCode ?gg_gemeente .
+  {
+    select (max(?wktyear) as ?max) ?gg_gemeente
+    {
+      ?gg_gemeente geo:hasGeometry ?geo .
+      ?geo gg:year ?wktyear .
+      filter(?wktyear <= "1918"^^xsd:gYear)
+    } group by ?gg_gemeente
+  }
+  ?gg_gemeente geo:hasGeometry [ gg:year ?max ; geo:asWKT ?wkt ] .
+  filter not exists {
+    ?gg_gemeente gg:startDate ?startdate
+    filter(?startdate >= "1918-01-01"^^<http://www.w3.org/2001/XMLSchema#date>)
+  }
+  filter not exists {
+    ?gg_gemeente gg:endDate ?enddate
+    filter(?enddate <= "1918-01-01"^^<http://www.w3.org/2001/XMLSchema#date>)
+  }
+  bind(xsd:float(?occ_n)/xsd:float(?deceased_n) * 100 as ?occshare)
+  bind(concat('reds,', str(?occshare / 100)) as ?wktColor)
+  bind(concat(substr(str(?occshare), 0, 4),'%_', strafter(str(?gg_gemeente), 'gemeentenaam/')) as ?wktTooltip)
+}
