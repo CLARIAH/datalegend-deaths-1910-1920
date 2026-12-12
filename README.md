@@ -66,6 +66,20 @@ link.
 **Checked on 2026-12-12:** an index built from scratch reproduces all 8
 expected results exactly.
 
+## Why the story page is static
+
+> **Real interactivity belongs in the live layer.**
+
+The archive keeps what the story says: its text, its queries, their results
+and its figures. Static pages and plain files last longest, so the figures
+here are fixed images. On Druid you could hover over a chart or map to see
+exact values; here, each query links to its full result as a CSV file
+instead, so every number can still be looked up.
+
+Exploring the data further, changing a query and running it again, is the
+job of a live SPARQL service and its editor (for example LDMax's SPARQL IDE
+or MatGUI on a public endpoint), not of the archive.
+
 ## Contents
 
 | Path | What |
@@ -74,7 +88,7 @@ expected results exactly.
 | `queries-original/` | The record: every query exactly as it was on Druid, unchanged. |
 | `queries-original/story/` | The story's 8 queries as the story ran them, numbered like `queries/story/`. Compare a file with its partner to see what changed. |
 | `queries-original/other/` | 6 other public queries saved on Druid for this dataset, by dataLegend and Ruben Schalk; last version of each. 5 use Virtuoso-only functions (`bif:`) and do not run on QLever; they are kept as a record. |
-| `expected/qlever/` | Results of `queries/story/` on QLever: what `run.py compare` checks against. |
+| `expected/qlever/` | Results of `queries/story/` on QLever, as CSV: what `run.py compare` checks against, and what the story page links to. |
 | `expected/druid-virtuoso-original/` | Results of the original queries on Druid's Virtuoso, 2026-12-12: the numbers the story showed. |
 | `docs/query-fixes.md` | Why the queries had to be fixed, how they were checked, and where the original story's numbers were wrong. |
 | `story/` | The story as Druid stored it (`.json`), and as readable Markdown. |

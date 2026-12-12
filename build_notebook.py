@@ -107,7 +107,8 @@ def metadata_block(text):
 
 
 def query_links(q, sparql, title):
-    links = [f"[View query file]({REPO_URL}/blob/main/queries/story/{q}.rq)"]
+    links = [f"[View query file]({REPO_URL}/blob/main/queries/story/{q}.rq)",
+             f"[Result as CSV]({REPO_URL}/blob/main/expected/qlever/{q}.csv)"]
     if PUBLIC_ENDPOINT:
         frag = urllib.parse.urlencode({"query": sparql, "endpoint": PUBLIC_ENDPOINT, "requestMethod": "POST",
                                        "tabTitle": title, "outputFormat": "table"}, quote_via=urllib.parse.quote)
