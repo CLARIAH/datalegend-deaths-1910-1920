@@ -4,3 +4,4 @@ shapely
 notebook
 nbconvert
 qlever
+quarto-cli

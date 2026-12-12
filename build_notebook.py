@@ -1,11 +1,15 @@
 #!/usr/bin/env python3
 """Build spanish-flu-story.ipynb from the story as Druid stored it.
 
-Text blocks become Markdown cells, unchanged. Each query block becomes a
-code cell that runs the matching (fixed) query from queries/story/ against the
-local QLever and draws what the story showed: a table, a chart or a map.
+Text blocks become Markdown cells, unchanged; only the story's metadata
+block (authors, affiliations, abstract) is turned into readable text. Each
+query block becomes a collapsible block with the query and links, then a code
+cell that runs the matching query from queries/story/ against the local QLever
+and draws what the story showed: a table, a chart or a map.
 """
 import json
+import re
+import urllib.parse
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
@@ -13,20 +17,26 @@ STORY = json.loads((ROOT / "story" / "spanish-flu-story-druid.json").read_text()
 
 QUERIES = sorted(p.stem for p in (ROOT / "queries" / "story").glob("*.rq"))
 
+REPO_URL = "https://github.com/CLARIAH/datalegend-deaths-1910-1920"
+# A public SPARQL endpoint serving this dataset. When set, each query gets a
+# "Run this query" link that opens it in YASGUI on that endpoint.
+PUBLIC_ENDPOINT = None
+YASGUI = "https://yasgui.org/"
+
 # How each story query is shown, in story order.
 VIEWS = [
-    'df = sparql("{q}")\ndf',
+    'df = sparql("{q}")\nshow_table(df)',
     'df = sparql("{q}")\nshow_map(df, "occshare", "Share of known occupations (%)", cmap="Reds")',
     'df = sparql("{q}")\n'
     'ax = df.set_index("month").plot(marker="o", figsize=(8, 4), title="Deaths per month")\n'
     'ax.set_xlabel("month"); ax.set_ylabel("deaths");',
     'df = sparql("{q}")\nshow_map(df, "excess", "Excess mortality in 1918 (1918 deaths / mean 1910-1917)",'
     ' cmap="Reds", vmax=df["excess"].quantile(0.98))',
-    'df = sparql("{q}")\ndf.head(20)',
+    'df = sparql("{q}")\nshow_table(df.head(20))',
     'df = sparql("{q}")\n'
     'ax = df.set_index("age").plot(figsize=(8, 4), title="Share of deaths by age (%)")\n'
     'ax.set_ylabel("% of deaths");',
-    'df = sparql("{q}")\ndf.head(20)',
+    'df = sparql("{q}")\nshow_table(df.head(20))',
     'df = sparql("{q}")\n'
     'ax = df.plot.scatter(x="hiscam", y="excess_death_rate", figsize=(6, 4),'
     ' title="Mean excess mortality (ages 18-45) by HISCAM score")',
@@ -57,6 +67,11 @@ def sparql(name):
         return pd.read_csv(io.BytesIO(r.read()))
 
 
+def show_table(df):
+    """Show a result table without pandas' row numbers."""
+    return df.style.hide(axis="index")
+
+
 def show_map(df, value, title, cmap="Reds", vmax=None):
     """Draw the municipalities' WKT polygons, coloured by `value`."""
     patches, values = [], []
@@ -77,6 +92,27 @@ def show_map(df, value, title, cmap="Reds", vmax=None):
     fig.colorbar(pc, ax=ax, shrink=0.6)
     plt.show()
 '''
+
+
+def metadata_block(text):
+    """Turn the story's <lncsmetadata> block into readable Markdown."""
+    affs = dict(re.findall(r"- id: (\d+)\s+name: (.+)", text))
+    people = re.findall(r"- name: (.+)\s+orcid: (\S+)\s+affiliation: (\S+)", text)
+    keywords = re.findall(r"^  - (.+)$", text.split("keywords:")[1].split("abstract:")[0], flags=re.M)
+    abstract = text.split("abstract:")[1].split("</lncsmetadata>")[0].strip()
+    lines = ["**Authors:** " + "; ".join(
+        f"[{n.strip()}](https://orcid.org/{o}) ({', '.join(affs[a] for a in aff.split(','))})"
+        for n, o, aff in people), "", f"**Abstract:** {abstract}", "", "**Keywords:** " + ", ".join(keywords)]
+    return "\n".join(lines)
+
+
+def query_links(q, sparql, title):
+    links = [f"[View query file]({REPO_URL}/blob/main/queries/story/{q}.rq)"]
+    if PUBLIC_ENDPOINT:
+        frag = urllib.parse.urlencode({"query": sparql, "endpoint": PUBLIC_ENDPOINT, "requestMethod": "POST",
+                                       "tabTitle": title, "outputFormat": "table"}, quote_via=urllib.parse.quote)
+        links.append(f"[Run this query]({YASGUI}#{frag})")
+    return " · ".join(links)
 
 
 def md(text):
@@ -104,14 +140,16 @@ def main():
     qi = 0
     for block in STORY["content"]:
         if block["type"] == "paragraph":
-            cells.append(md(block["paragraph"]))
+            text = block["paragraph"]
+            cells.append(md(metadata_block(text) if "<lncsmetadata>" in text else text))
         elif block["type"] == "query":
             q = QUERIES[qi]
             if block.get("caption"):
                 cells.append(md(f"*{block['caption']}*"))
             sparql = (ROOT / "queries" / "story" / f"{q}.rq").read_text().rstrip()
-            cells.append(md(f"<details>\n<summary>SPARQL query: <code>queries/story/{q}.rq</code></summary>\n\n"
-                            f"```sparql\n{sparql}\n```\n\n</details>"))
+            title = re.search(r"^#\+ summary: (.+)$", sparql, flags=re.M).group(1)
+            cells.append(md(f"<details>\n<summary>SPARQL query: {title}</summary>\n\n"
+                            f"```sparql\n{sparql}\n```\n\n</details>\n\n{query_links(q, sparql, title)}"))
             cells.append(code(f"# queries/story/{q}.rq\n" + VIEWS[qi].format(q=q)))
             qi += 1
     assert qi == len(QUERIES) == len(VIEWS)

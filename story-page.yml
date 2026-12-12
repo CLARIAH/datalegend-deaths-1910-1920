@@ -1,0 +1,11 @@
+# Quarto settings for the static story page: story text, results and
+# collapsible queries, without the Python code.
+title: "The 'Spanish' Flu Epidemic in The Netherlands 1918-19"
+echo: false
+warning: false
+format:
+  html:
+    toc: true
+    toc-depth: 2
+    embed-resources: true
+    page-layout: article

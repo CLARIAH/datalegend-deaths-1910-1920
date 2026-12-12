@@ -49,6 +49,20 @@ as a table, chart or map. It is saved with its output, so it
 can also be read without running anything. `build_notebook.py` regenerates
 it from `story/spanish-flu-story-druid.json`.
 
+**For readers who don't code:** `page/spanish-flu-story.html` is the same
+story as a single web page: text, tables, charts and maps, with each query
+folded away under a ▶ and a link to its file. There is no Python. To rebuild
+it after rerunning the notebook:
+
+```bash
+quarto render spanish-flu-story.ipynb --to html --metadata-file story-page.yml --output spanish-flu-story.html
+mv spanish-flu-story.html page/
+```
+
+Once a public SPARQL endpoint serves this dataset, set `PUBLIC_ENDPOINT` in
+`build_notebook.py` and rebuild. Each query then also gets a "Run this query"
+link.
+
 **Checked on 2026-12-12:** an index built from scratch reproduces all 8
 expected results exactly.
 
@@ -66,6 +80,7 @@ expected results exactly.
 | `story/` | The story as Druid stored it (`.json`), and as readable Markdown. |
 | `metadata/druid-dataset.json` | Druid's description of the dataset and its graphs. |
 | `spanish-flu-story.ipynb` | The story as a notebook. |
+| `page/spanish-flu-story.html` | The story as a web page without code, built from the notebook with Quarto (`story-page.yml`). |
 | `run.py`, `Qleverfile`, `build_notebook.py` | Scripts. |
 
 ## What changed compared to the story on Druid
@@ -83,7 +98,7 @@ expected results exactly.
 
 Details are in `docs/query-fixes.md`.
 
-- **Contact:** the story's closing contact line now points to data@iisg.nl instead of an author's personal email address. This is the only change to the story text.
+- **Contact:** the story's closing contact line now points to data@iisg.nl instead of an author's personal email address. Apart from that, the story text is unchanged; only its metadata block (authors, abstract, keywords) is laid out as readable text instead of code.
 
 ## Related
 
