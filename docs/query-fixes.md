@@ -8,7 +8,7 @@ All 8 queries in the story were run on both engines Druid now offers:
 **Speedy** (the default `/sparql` endpoint) and the reinstated **Virtuoso**
 service (`/services/deaths-1910-1920/sparql`).
 
-- `queries/story-original/`: the queries exactly as in the story, numbered 01-08 in story order
+- `queries-original/story/`: the queries exactly as in the story, numbered 01-08 in story order
 - `queries/story/`: the same queries, made to work on standards-compliant engines
 - `expected/druid-virtuoso-original/`: results of the **original** queries on Druid's Virtuoso, 2026-12-12 (the
   numbers the story showed)

@@ -142,7 +142,7 @@ def stop(args):
 def query_files(args):
     files = sorted((ROOT / "queries" / "story").glob("*.rq"))
     if args.all:
-        files += sorted((ROOT / "queries" / "other").glob("*.rq"))
+        files += sorted((ROOT / "queries-original" / "other").glob("*.rq"))
     return files
 
 
@@ -205,7 +205,7 @@ def main():
     p.add_argument("--source", default="dataverse",
                    help="where to get the data: dataverse (default), druid, or a local file path")
     p.add_argument("--doi", help="override the dataset DOI on Dataverse.nl")
-    p.add_argument("--all", action="store_true", help="also run queries/other/ (no expected results)")
+    p.add_argument("--all", action="store_true", help="also run queries-original/other/ (no expected results; most need Virtuoso)")
     p.add_argument("--force", action="store_true", help="rebuild the index even if it exists")
     args = p.parse_args()
     for name in [args.step] if args.step else ["get-data", "index", "start", "queries", "compare"]:

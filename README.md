@@ -32,7 +32,7 @@ python3 run.py                   # get data, build index, start QLever, run quer
 | `get-data` | Downloads `deaths-1910-1920.nq.gz` (166 MB) into `work/` and checks its SHA-256. Default source: Dataverse.nl, [doi:10.34894/QNMHPR](https://doi.org/10.34894/QNMHPR). Alternatives: `--source druid` (until 2026-12-31) or `--source /path/to/deaths-1910-1920.nq.gz`. |
 | `index` | Builds a QLever index in `work/`, which takes about 70 seconds. |
 | `start` | Starts QLever on <http://localhost:7019>. |
-| `queries` | Runs `queries/story/*.rq` and writes `results/*.csv`. Add `--all` to also run `queries/other/`. |
+| `queries` | Runs `queries/story/*.rq` and writes `results/*.csv`. Add `--all` to also run `queries-original/other/`. |
 | `compare` | Checks `results/` against `expected/qlever/`. |
 | `stop` | Stops QLever. |
 
@@ -56,9 +56,10 @@ expected results exactly.
 
 | Path | What |
 |---|---|
-| `queries/story/` | The story's 8 queries, numbered in story order, fixed to run on any standard SPARQL 1.1 engine. They carry a grlc header. |
-| `queries/story-original/` | The same queries exactly as they were in the story on Druid. |
-| `queries/other/` | 6 other public queries saved on Druid for this dataset, by dataLegend and Ruben Schalk; last version of each. 5 use Virtuoso-only functions (`bif:`) and do not run on QLever; they are kept as a record. |
+| `queries/story/` | The queries to use: the story's 8 queries, numbered in story order, made to run on any standard SPARQL 1.1 engine. They carry a grlc header. |
+| `queries-original/` | The record: every query exactly as it was on Druid, unchanged. |
+| `queries-original/story/` | The story's 8 queries as the story ran them, numbered like `queries/story/`. Compare a file with its partner to see what changed. |
+| `queries-original/other/` | 6 other public queries saved on Druid for this dataset, by dataLegend and Ruben Schalk; last version of each. 5 use Virtuoso-only functions (`bif:`) and do not run on QLever; they are kept as a record. |
 | `expected/qlever/` | Results of `queries/story/` on QLever: what `run.py compare` checks against. |
 | `expected/druid-virtuoso-original/` | Results of the original queries on Druid's Virtuoso, 2026-12-12: the numbers the story showed. |
 | `docs/query-fixes.md` | Why the queries had to be fixed, how they were checked, and where the original story's numbers were wrong. |
