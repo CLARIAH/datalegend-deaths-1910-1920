@@ -15,6 +15,7 @@ data story built on it, *The 'Spanish' Flu Epidemic in The Netherlands
 - **Story:** written by Ruben Schalk, Rick Mourits, Ingrid van Dijk, Auke Rijpma
   and Richard Zijdeman (first version 2020, Druid version 2023), formerly
   <https://druid.datalegend.net/fair-paper-project/-/stories/The-Spanish-Flu-Epidemic-in-NL>.
+  - **Read it online:** <https://clariah.github.io/datalegend-deaths-1910-1920/page/spanish-flu-story.html> (no code; each query and its result linked).
 
 ## Rerun the story
 
