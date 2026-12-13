@@ -1,8 +1,9 @@
 # Openarch Dutch death certificates 1910-1920: data, queries and the Spanish flu story
 
 This repository keeps the dataset **Openarch Dutch death certificates 1910-1920
-as Linked Data (RDF)** usable after
-Druid (druid.datalegend.net) is switched off on 2026-12-31. It also keeps the
+as Linked Data (RDF)** usable after the TriplyDB instance at
+druid.datalegend.net ends on 2026-12-31, when dataLegend's triplestore Druid
+moves to LDMax. It also keeps the
 data story built on it, *The 'Spanish' Flu Epidemic in The Netherlands
 1918-19*, which can now be rerun on your own computer.
 

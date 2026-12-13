@@ -37,7 +37,7 @@ ENDPOINT = "http://localhost:7019"
 # The dataset on Dataverse.nl.
 DATAVERSE = "https://dataverse.nl"
 DOI = "doi:10.34894/QNMHPR"
-# Druid serves the same file until it is switched off on 2026-12-31.
+# Druid's TriplyDB instance serves the same file until it ends on 2026-12-31.
 DRUID_URL = "https://api.druid.datalegend.net/datasets/dataLegend/deaths-1910-1920/download.nq.gz"
 
 
